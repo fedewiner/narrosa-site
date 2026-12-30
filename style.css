@@ -54,3 +54,14 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding-top: 1
   dt { padding: .7rem 0 0; }
   dd { border: 0; padding-top: .1rem; }
 }
+
+/* Liquid glass tile for the app icon (web only; app icon files stay flat) */
+.hero { position: relative; isolation: isolate; }
+.hero::before { content: ""; position: absolute; z-index: -1; left: -6rem; top: -3rem; width: 26rem; height: 20rem;
+  background: radial-gradient(circle at 30% 40%, rgba(236,102,55,.34), transparent 55%), radial-gradient(circle at 62% 60%, rgba(255,255,255,.16), transparent 58%); filter: blur(24px); }
+.glass { width: 10rem; aspect-ratio: 1; margin: 0 0 2rem; border-radius: 23%; position: relative; overflow: hidden;
+  background: linear-gradient(160deg, rgba(255,255,255,.22), rgba(255,255,255,.07) 45%, rgba(255,255,255,.12));
+  -webkit-backdrop-filter: blur(22px) saturate(180%); backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.75), inset 0 -1px 1px rgba(255,255,255,.28), inset 0 0 0 1px rgba(255,255,255,.16), 0 1.25rem 2.5rem rgba(0,0,0,.6); }
+.glass::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,.18), transparent 42%); pointer-events: none; }
+.glass img { width: 100%; height: 100%; filter: drop-shadow(0 3px 5px rgba(0,0,0,.45)); }
