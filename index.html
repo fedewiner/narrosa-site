@@ -3,80 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Narrosa: write, and see the book</title>
-<meta name="description" content="A writing app for Mac and iPad that shows your text as finished pages while you type. Exports PDF, EPUB, DOCX and more.">
+<title>Narrosa: write your book and see its pages</title>
+<meta name="description" content="Narrosa is a writing app for Mac and iPad. It sets your text as finished pages while you type and exports PDF, EPUB, DOCX and more.">
 <link rel="canonical" href="https://fedewiner.github.io/narrosa-site/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Narrosa: write, and see the book">
-<meta property="og:description" content="A writing app for Mac and iPad that shows your text as finished pages while you type. Exports PDF, EPUB, DOCX and more.">
+<meta property="og:title" content="Narrosa: write your book and see its pages">
+<meta property="og:description" content="Narrosa is a writing app for Mac and iPad. It sets your text as finished pages while you type and exports PDF, EPUB, DOCX and more.">
 <meta property="og:url" content="https://fedewiner.github.io/narrosa-site/">
-<meta property="og:image" content="https://fedewiner.github.io/narrosa-site/images/share.png?v=5">
+<meta property="og:image" content="https://fedewiner.github.io/narrosa-site/images/share.png?v=10">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="images/icon-64.png?v=5">
-<link rel="apple-touch-icon" href="images/icon-180.png?v=5">
-<link rel="stylesheet" href="style.css?v=5">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg?v=10">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png?v=10">
+<link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png?v=10">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png?v=10">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap">
-<a class="brand" href="./">Narrosa</a>
-<nav aria-label="Main"><a href="./" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Narrosa, home"><img class="logo" src="brand/logo.svg?v=10" alt="" width="24" height="24"><svg class="word" xmlns="http://www.w3.org/2000/svg" viewBox="-221.21 -50.00 442.42 100.00" width="212" height="48" aria-hidden="true" aria-label="Narrosa"><path fill="#FFFFFF" d="M-219.96 48.61Q-221.07 48.61 -221.07 47.63L-221.21 -47.35Q-221.21 -48.47 -220.1 -48.47H-207.54L-183.97 6.49L-184.67 -47.35Q-184.67 -48.47 -183.41 -48.47H-169.61Q-168.77 -48.47 -168.77 -47.35L-168.63 47.77Q-168.63 48.61 -169.33 48.61H-181.6L-205.73 -2.72L-204.75 47.49Q-204.75 48.61 -206.01 48.61ZM-159.84 47.91 -142.55 -47.91Q-142.41 -48.47 -141.85 -48.47H-121.63Q-121.07 -48.47 -120.93 -47.91L-104.34 47.91Q-104.2 48.61 -104.89 48.61H-120.37Q-120.93 48.61 -121.07 47.91L-122.61 37.73H-141.57L-143.11 47.91Q-143.25 48.61 -143.81 48.61H-159.29Q-159.84 48.61 -159.84 47.91ZM-138.78 22.8H-125.4L-131.11 -16.39L-131.95 -21.55L-132.51 -16.39ZM-93.6 48.61Q-94.15 48.61 -94.15 47.91L-93.87 -47.91Q-93.87 -48.47 -93.32 -48.47H-65.14Q-57.61 -48.47 -51.27 -44.77Q-44.92 -41.07 -41.16 -34.87Q-37.39 -28.66 -37.39 -20.85Q-37.39 -15.69 -38.92 -11.58Q-40.46 -7.46 -42.55 -4.6Q-44.64 -1.74 -46.32 -0.35Q-38.78 8.02 -38.78 19.32L-38.64 47.91Q-38.64 48.61 -39.34 48.61H-55.1Q-55.66 48.61 -55.66 48.19V19.32Q-55.66 14.3 -59.22 10.6Q-62.77 6.9 -67.93 6.9H-77.14L-77.28 47.91Q-77.28 48.61 -77.84 48.61ZM-77.14 -9.83H-65.14Q-60.82 -9.83 -57.47 -13.04Q-54.13 -16.25 -54.13 -20.85Q-54.13 -25.31 -57.4 -28.52Q-60.68 -31.73 -65.14 -31.73H-77.14ZM-24.98 48.61Q-25.53 48.61 -25.53 47.91L-25.26 -47.91Q-25.26 -48.47 -24.7 -48.47H3.48Q11.01 -48.47 17.35 -44.77Q23.7 -41.07 27.46 -34.87Q31.23 -28.66 31.23 -20.85Q31.23 -15.69 29.7 -11.58Q28.16 -7.46 26.07 -4.6Q23.98 -1.74 22.3 -0.35Q29.83 8.02 29.83 19.32L29.97 47.91Q29.97 48.61 29.28 48.61H13.52Q12.96 48.61 12.96 48.19V19.32Q12.96 14.3 9.4 10.6Q5.85 6.9 0.69 6.9H-8.52L-8.66 47.91Q-8.66 48.61 -9.22 48.61ZM-8.52 -9.83H3.48Q7.8 -9.83 11.15 -13.04Q14.49 -16.25 14.49 -20.85Q14.49 -25.31 11.22 -28.52Q7.94 -31.73 3.48 -31.73H-8.52ZM68.89 50Q61.36 50 55.15 46.16Q48.94 42.33 45.18 35.98Q41.41 29.64 41.41 21.97L41.55 -22.25Q41.55 -29.92 45.25 -36.19Q48.94 -42.47 55.22 -46.23Q61.49 -50 68.89 -50Q76.42 -50 82.55 -46.23Q88.69 -42.47 92.39 -36.19Q96.08 -29.92 96.08 -22.25L96.22 21.97Q96.22 29.64 92.53 35.98Q88.83 42.33 82.62 46.16Q76.42 50 68.89 50ZM68.89 33.12Q73.07 33.12 76.21 29.71Q79.35 26.29 79.35 21.97L79.21 -22.25Q79.21 -26.85 76.28 -30.06Q73.35 -33.26 68.89 -33.26Q64.56 -33.26 61.49 -30.13Q58.43 -26.99 58.43 -22.25V21.97Q58.43 26.57 61.49 29.85Q64.56 33.12 68.89 33.12ZM131.93 50Q124.4 50 118.19 46.16Q111.98 42.33 108.29 35.98Q104.59 29.64 104.59 21.97V15.55Q104.59 14.85 105.29 14.85H120.91Q121.47 14.85 121.47 15.55V21.97Q121.47 26.57 124.54 29.85Q127.6 33.12 131.93 33.12Q136.25 33.12 139.32 29.78Q142.39 26.43 142.39 21.97Q142.39 16.81 135.69 13.04Q133.46 11.79 128.72 9.14Q123.98 6.49 119.79 4.11Q112.12 -0.35 108.43 -7.11Q104.73 -13.88 104.73 -22.38Q104.73 -30.2 108.5 -36.4Q112.26 -42.61 118.47 -46.23Q124.67 -49.86 131.93 -49.86Q139.32 -49.86 145.53 -46.16Q151.73 -42.47 155.43 -36.26Q159.12 -30.06 159.12 -22.38V-10.95Q159.12 -10.39 158.57 -10.39H142.95Q142.39 -10.39 142.39 -10.95L142.25 -22.38Q142.25 -27.27 139.18 -30.33Q136.11 -33.4 131.93 -33.4Q127.6 -33.4 124.54 -30.13Q121.47 -26.85 121.47 -22.38Q121.47 -17.78 123.42 -14.71Q125.37 -11.65 130.53 -8.86Q131.23 -8.44 133.25 -7.39Q135.27 -6.35 137.65 -5.02Q140.02 -3.7 141.9 -2.72Q143.78 -1.74 144.2 -1.46Q151.17 2.44 155.22 8.09Q159.26 13.74 159.26 21.97Q159.26 29.92 155.57 36.26Q151.87 42.61 145.66 46.3Q139.46 50 131.93 50ZM165.68 47.91 182.97 -47.91Q183.11 -48.47 183.67 -48.47H203.89Q204.45 -48.47 204.59 -47.91L221.19 47.91Q221.33 48.61 220.63 48.61H205.15Q204.59 48.61 204.45 47.91L202.92 37.73H183.95L182.42 47.91Q182.28 48.61 181.72 48.61H166.24Q165.68 48.61 165.68 47.91ZM186.74 22.8H200.13L194.41 -16.39L193.57 -21.55L193.01 -16.39Z"/></svg></a>
+<nav class="links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="documentation.html">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<a class="pill" href="index.html#availability">App Store</a>
 </div></header>
 <main id="main">
-<div class="wrap">
-<div class="hero">
-<div class="glass"><img src="images/symbol.svg" alt="Narrosa icon" width="1024" height="1024"></div>
-<h1>Write. See the book.</h1>
-<p class="lead">Most writing apps show you text. Narrosa shows you the book. Your words go in on the left. Finished pages come out on the right, while you type.</p>
-<p class="status">Coming soon to the App Store</p>
-<p class="muted">Narrosa for Mac and iPad</p>
+<section class="hero center"><div class="wrap">
+<p class="eyebrow">Mac<i>·</i>iPad</p>
+<div class="tile"><img src="brand/symbol.svg?v=10" alt="Narrosa app icon" width="72" height="72"></div>
+<h1><span class="beat">Write your book.</span> <span class="beat">Watch its pages appear.</span></h1>
+<p class="lead">Narrosa is a writing app for novels, plays, theses, papers and reports. You write on one side, and typeset pages appear on the other as you type. When the text is ready, export it for print, for e&#8209;readers or for your publisher.</p>
+<div class="actions"><a class="button" href="#availability">Coming soon to the App Store</a><a href="documentation.html">Read the documentation ›</a></div>
+<figure class="shot"><a href="images/mac-dark.jpg"><picture><source media="(max-width: 44rem)" srcset="images/mac-dark-phone.jpg" width="1496" height="1066"><img src="images/mac-dark.jpg" alt="Narrosa on the Mac: the sections of a novel, the text of a chapter, and the typeset book page beside it" width="1800" height="1126"></picture></a></figure>
+</div></section>
+
+<section class="band center" aria-labelledby="order"><div class="wrap">
+<h2 id="order">Move a chapter. The numbers follow.</h2>
+<p class="lead">Narrosa numbers figures, tables, equations and headings, and keeps every reference to them correct. Cite a source in the text, and it appears in the reference list in the style your university or publisher asks for.</p>
+<figure class="shot"><a href="images/paper-dark.jpg"><picture><source media="(max-width: 44rem)" srcset="images/paper-dark-phone.jpg" width="1000" height="1316"><img src="images/paper-dark.jpg" alt="A physics paper in Narrosa with a table and references in the text, and the page with a chart and its reference list" width="2480" height="1316" loading="lazy"></picture></a></figure>
+</div></section>
+
+<section class="band center" aria-labelledby="ipad"><div class="wrap">
+<h2 id="ipad">Pick up your iPad and keep writing.</h2>
+<p class="lead">The iPad app has the same writing, design and export functions as the Mac app. Turn on iCloud Drive to keep your books up to date on both.</p>
+<figure class="shot"><a href="images/ipad-dark.jpg"><picture><source media="(max-width: 44rem)" srcset="images/ipad-dark-phone.jpg" width="1320" height="1076"><img src="images/ipad-dark.jpg" alt="Narrosa on iPad with the text of a chapter beside its book page" width="1600" height="1200" loading="lazy"></picture></a></figure>
+</div></section>
+
+<section class="band" aria-labelledby="features"><div class="wrap">
+<h2 id="features" class="center">Everything built in.</h2>
+<div class="bento">
+<div class="card"><p class="eyebrow">Writing</p><h3>Formatted text, plain files</h3><p>Write in Markdown with its marks hidden until your cursor reaches them. Type / to insert a heading, table, image or note.</p><p class="facts">Find and replace, checklists, drag text to move it</p></div>
+<div class="card"><p class="eyebrow">Sections</p><h3>Arrange a long book</h3><p>Reorder chapters by dragging them. Select several to edit them as one continuous text, while each change stays in its own chapter.</p><p class="facts">Parts, chapters, appendix, dedication, epigraph and more</p></div>
+<div class="card"><p class="eyebrow">Tables and lists</p><h3>Type straight into the cells</h3><p>Add rows and columns as you go, or paste cells from a spreadsheet. Lists have levels, and their numbers update when you move an item.</p><p class="facts">Captions, column alignment, four table styles</p></div>
+<div class="card"><p class="eyebrow">Images</p><h3>Place pictures in the text</h3><p>Drop in an image and set its width, caption and description. Give one a full page, or run it to the edge of the paper.</p><p class="facts">Chapter images, scene breaks, title page logo</p></div>
+<div class="card"><p class="eyebrow">Equations and diagrams</p><h3>Write them as text</h3><p>Enter equations in LaTeX and diagrams in Mermaid. Both are drawn on the page and can be numbered and referenced.</p><p class="facts">Flowcharts, sequences, timelines, charts, mind maps</p></div>
+<div class="card"><p class="eyebrow">Citations</p><h3>Sources in 16 styles</h3><p>Add your library as BibTeX or CSL-JSON. Narrosa sets citations, footnotes and the reference list, and accepts other CSL styles.</p><p class="facts">APA, MLA, Chicago, Harvard, IEEE, Vancouver, DIN 1505-2, ISO 690</p></div>
+<div class="card"><p class="eyebrow">Templates</p><h3>25 ways to begin</h3><p>Start with a novel, play, thesis, article or report that already looks right. Save your own documents as templates.</p><p class="facts">Books, work, academic and blank</p></div>
+<div class="card"><p class="eyebrow">Page design</p><h3>Set every detail of the page</h3><p>Choose the trim size, margins, columns, drop caps, headers and notes. The pages update with each change.</p><p class="facts">Hyphenation, baseline grid, widow and orphan control</p></div>
+<div class="card"><p class="eyebrow">Fonts</p><h3>Good type from the start</h3><p>Twelve open fonts come with the app. Download more than 100 others for free, use the fonts on your Mac, or add your own files.</p><p class="facts">Serif, sans serif, code and many scripts</p></div>
+<div class="card"><p class="eyebrow">Languages</p><h3>Write in 122 languages</h3><p>Hyphenation, quotation marks and words such as “Chapter” follow the language. A single paragraph can have its own.</p><p class="facts">Right to left for Arabic, Hebrew, Persian and Urdu</p></div>
+<div class="card"><p class="eyebrow">Focus</p><h3>Fill the screen with your text</h3><p>Focus mode hides everything else. Dim all paragraphs except the one you are writing, and keep the current line in the middle.</p><p class="facts">Word count, reading time and nine more statistics</p></div>
+<div class="card"><p class="eyebrow">Night</p><h3>Pages that suit the evening</h3><p>Show your pages white, dimmed or dark. Narrosa remembers one choice for light windows and one for dark windows.</p><p class="facts">Files and prints stay white</p></div>
+<div class="card"><p class="eyebrow">Writing Tools</p><h3>Proofread with Apple Intelligence</h3><p>Proofread, rewrite or summarize text in the editor. Citations and equations are protected, and one Undo restores your version.<sup><a href="#note-tools">3</a></sup></p><p class="facts">On supported Mac models</p></div>
+<div class="card"><p class="eyebrow">Import</p><h3>Bring the draft you have</h3><p>Open a document and Narrosa sorts it into title, abstract, chapters and references. DOCX keeps the most detail.</p><p class="facts">DOCX, DOC, RTF, ODT, LaTeX, HTML, XML, Markdown</p></div>
+<div class="card"><p class="eyebrow">Export</p><h3>Send it in the right format</h3><p>Preview a PDF or EPUB before you save it, and try other styles on it. Open your text in Pages with one command.</p><p class="facts">PDF, PDF/X, EPUB, DOCX, ODT, RTF, LaTeX, HTML, JATS, ICML</p></div>
+<div class="card"><p class="eyebrow">Preflight</p><h3>Find problems before you export</h3><p>Checks cover margins, page count, image resolution, missing fonts, the e-book cover and the ISBN. Each message says what to change.</p><p class="facts">Print and e-book checks</p></div>
+<div class="card"><p class="eyebrow">Versions</p><h3>Go back when you need to</h3><p>Compare your book with an earlier version and restore a paragraph, a chapter or everything. Your present text is kept first.</p><p class="facts">A version every ten minutes, a backup every day</p></div>
+<div class="card"><p class="eyebrow">Mac and iPad settings</p><h3>Follows your system</h3><p>Narrosa uses your language, region, paper size, units, accent color and appearance. It respects your contrast, transparency and motion settings.</p><p class="facts">Menus in 33 languages</p></div>
 </div>
-<div class="demo" role="group" aria-label="How Narrosa works">
-<input class="pause" type="checkbox" id="pause"><label class="pause-label" for="pause">Pause or play</label>
-<div class="stage">
-<div class="step"><h3>Write</h3><div class="two"><div class="box "><p class="tag">You type</p><p class="code"># The Crossing</p><p class="code in" style="--d:0.6s">The sea was *older* than she had expected.</p></div><div class="box page in" style="--d:1.4s"><p class="tag">The page</p><p class="title">The Crossing</p><p>The sea was <em>older</em> than she had expected.</p></div></div></div>
-<div class="step"><h3>Cite</h3><div class="two"><div class="box "><p class="tag">You type</p><p class="code">Coasts store carbon [@duarte2013].</p></div><div class="box page in" style="--d:6.4s"><p class="tag">The page</p><p>Coasts store carbon (Duarte et al., 2013).</p><p class="tag">The reference list builds itself.</p></div></div></div>
-<div class="step"><h3>Publish</h3><div class="two"><div class="box "><p>One book.</p><p class="tag">Choose a template. Check it. Export.</p></div><div class="box  in" style="--d:11.2s"><div class="chips"><span>PDF</span><span>PDF/X</span><span>EPUB</span><span>DOCX</span><span>LaTeX</span></div></div></div></div>
+</div></section>
+
+<section class="band" aria-label="Devices and privacy"><div class="wrap duo">
+<div class="card"><h2>One book, on Mac and iPad.</h2><p>iCloud Drive keeps your manuscript up to date on both devices, and you can write without a connection. If you edit the same book on two devices, Narrosa merges the edits paragraph by paragraph.</p></div>
+<div class="card"><h2>Private by design.</h2><p>Your books stay on your device, or in your own iCloud Drive if you turn it on. Narrosa has no account, no ads and no analytics.</p><p><a href="privacy.html">Read the privacy policy ›</a></p></div>
+</div></section>
+
+<section class="band" aria-label="Resources"><div class="wrap">
+<div class="resources">
+<div><h3>Documentation (v1.0)</h3><p>Every feature, setting and shortcut, with release notes.</p><a href="documentation.html">Open the documentation ›</a></div>
+<div><h3>Support</h3><p>Contact, common questions and issue reporting.</p><a href="support.html">Get support ›</a></div>
+<div><h3>Privacy</h3><p>How your books and your data are handled.</p><a href="privacy.html">Read about privacy ›</a></div>
 </div>
-</div>
-<section aria-labelledby="numbers"><h2 id="numbers">All in.</h2>
-<div class="numbers"><p><b>25</b><span>book and paper templates</span></p><p><b>16</b><span>citation styles</span></p><p><b>122</b><span>languages</span></p><p><b>100+</b><span>free fonts to download</span></p></div>
-</section>
-<section aria-labelledby="features"><h2 id="features">What it does</h2>
-<div class="grid">
-<div><h3>Write</h3><ul><li>Markdown, with the signs hidden until you need them</li><li>Press / to insert anything</li><li>Focus mode, with the other paragraphs dimmed</li><li>Several chapters as one text</li><li>Earlier versions: compare and restore</li></ul></div>
-<div><h3>Set</h3><ul><li>25 templates, or save your own</li><li>Images, tables, diagrams and equations</li><li>Footnotes</li><li>Figures, tables and equations numbered for you</li><li>Hyphenation and quotes per language</li><li>Arabic and Hebrew, right to left</li></ul></div>
-<div><h3>Cite</h3><ul><li>BibTeX and CSL-JSON sources</li><li>16 styles, including APA, Chicago, MLA, Harvard and IEEE</li><li>Numbering follows when a chapter moves</li></ul></div>
-<div><h3>Publish</h3><ul><li>PDF and print-ready PDF/X</li><li>EPUB, DOCX, ODT, RTF and LaTeX</li><li>Web page, Markdown, plain text and more</li><li>A check for what a printer or store might refuse</li></ul></div>
-</div>
-</section>
-<section aria-labelledby="export"><h2 id="export">Easy on the eyes.</h2>
-<figure><a href="images/mac-dark.jpg"><picture><source media="(max-width: 40rem)" srcset="images/mac-dark-phone.jpg" width="800" height="1126"><img class="shot" src="images/mac-dark.jpg" alt="Narrosa in dark mode: text on the left, the book page on the right" width="1800" height="1126" loading="lazy"></picture></a><figcaption>Dark on screen. Your files and prints stay white.</figcaption></figure>
-</section>
-<section aria-labelledby="ipad"><h2 id="ipad">Your book goes with you.</h2>
-<figure><a href="images/ipad-dark.jpg"><picture><source media="(max-width: 40rem)" srcset="images/ipad-dark-phone.jpg" width="670" height="1200"><img class="shot" src="images/ipad-dark.jpg" alt="Narrosa on iPad in dark mode" width="1600" height="1200" loading="lazy"></picture></a><figcaption>The same two sides on iPad. iCloud Drive joins your changes, if you turn it on.</figcaption></figure>
-</section>
-<section aria-labelledby="private"><h2 id="private">Your words are yours.</h2>
-<p class="lead">No account. No ads. No tracking. Your books stay on your device, or in your own iCloud Drive if you choose.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</section>
-<section aria-labelledby="details"><h2 id="details">Details</h2>
-<dl>
-<dt>Works on</dt><dd>Mac with macOS 15 or later<br>iPad with iPadOS 18 or later</dd>
-<dt>Internet</dt><dd>Only to download extra fonts, or for iCloud if you turn it on</dd>
-<dt>Account</dt><dd>None</dd>
-<dt>App languages</dt><dd>33, including English, Spanish, German, French, Arabic, Chinese and Japanese</dd>
-<dt>Writing Tools</dt><dd>On a Mac with Apple Intelligence and macOS 15.2 or later</dd>
-<dt>Price</dt><dd>Not yet announced</dd>
-<dt>Availability</dt><dd>Coming soon to the App Store</dd>
-</dl>
-</section>
-<section aria-labelledby="support"><h2 id="support">Support</h2>
-<p>Write to <a href="mailto:mail@fedewiner.com">mail@fedewiner.com</a>, or <a href="https://github.com/fedewiner/narrosa-site/issues/new">open an issue on GitHub</a>. Issues are public, so leave out anything private.</p>
-<p><a href="support.html">Help and common questions</a></p>
-</section>
-</div>
+<ol class="notes">
+<li id="availability">Narrosa is coming soon to the App Store. The price has not been announced. It requires a Mac with macOS 15 or later, or an iPad with iPadOS 18 or later.</li>
+<li>iCloud Drive requires an Apple Account and is off until you turn it on. An internet connection is otherwise needed only to download additional fonts.</li>
+<li id="note-tools">Writing Tools require a Mac with Apple Intelligence and macOS 15.2 or later.</li>
+<li>Menus and windows are available in 33 languages, including Arabic, Chinese, English, French, German, Japanese and Spanish. The built-in help is in English.</li>
+</ol>
+</div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Federico Winer</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:mail@fedewiner.com">mail@fedewiner.com</a></div></footer>
+<footer class="foot"><div class="wrap">
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="documentation.html">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:mail@fedewiner.com">mail@fedewiner.com</a><a href="https://fedewiner.github.io/keskin-site/">Keskin</a></nav>
+<div class="sign"><a href="https://www.fedewiner.com" aria-label="Federico Winer"><img src="brand/fw-logo.svg?v=10" alt="FW" width="28" height="28"></a>
+<p>Copyright 2026 <a href="https://www.fedewiner.com">Federico Winer</a> (<a href="https://www.fedewiner.com">www.fedewiner.com</a>)</p></div>
+</div></footer>
 </body>
 </html>

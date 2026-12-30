@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narrosa Documentation</title>
+<meta name="description" content="The complete manual for Narrosa: writing, page design, citations, languages, import, export, shortcuts and release notes.">
+<link rel="canonical" href="https://fedewiner.github.io/narrosa-site/documentation.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Narrosa Documentation">
+<meta property="og:description" content="The complete manual for Narrosa: writing, page design, citations, languages, import, export, shortcuts and release notes.">
+<meta property="og:url" content="https://fedewiner.github.io/narrosa-site/documentation.html">
+<meta property="og:image" content="https://fedewiner.github.io/narrosa-site/images/share.png?v=10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg?v=10">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png?v=10">
+<link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png?v=10">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png?v=10">
+<link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Narrosa, home"><img class="logo" src="brand/logo.svg?v=10" alt="" width="24" height="24"><svg class="word" xmlns="http://www.w3.org/2000/svg" viewBox="-221.21 -50.00 442.42 100.00" width="212" height="48" aria-hidden="true" aria-label="Narrosa"><path fill="#FFFFFF" d="M-219.96 48.61Q-221.07 48.61 -221.07 47.63L-221.21 -47.35Q-221.21 -48.47 -220.1 -48.47H-207.54L-183.97 6.49L-184.67 -47.35Q-184.67 -48.47 -183.41 -48.47H-169.61Q-168.77 -48.47 -168.77 -47.35L-168.63 47.77Q-168.63 48.61 -169.33 48.61H-181.6L-205.73 -2.72L-204.75 47.49Q-204.75 48.61 -206.01 48.61ZM-159.84 47.91 -142.55 -47.91Q-142.41 -48.47 -141.85 -48.47H-121.63Q-121.07 -48.47 -120.93 -47.91L-104.34 47.91Q-104.2 48.61 -104.89 48.61H-120.37Q-120.93 48.61 -121.07 47.91L-122.61 37.73H-141.57L-143.11 47.91Q-143.25 48.61 -143.81 48.61H-159.29Q-159.84 48.61 -159.84 47.91ZM-138.78 22.8H-125.4L-131.11 -16.39L-131.95 -21.55L-132.51 -16.39ZM-93.6 48.61Q-94.15 48.61 -94.15 47.91L-93.87 -47.91Q-93.87 -48.47 -93.32 -48.47H-65.14Q-57.61 -48.47 -51.27 -44.77Q-44.92 -41.07 -41.16 -34.87Q-37.39 -28.66 -37.39 -20.85Q-37.39 -15.69 -38.92 -11.58Q-40.46 -7.46 -42.55 -4.6Q-44.64 -1.74 -46.32 -0.35Q-38.78 8.02 -38.78 19.32L-38.64 47.91Q-38.64 48.61 -39.34 48.61H-55.1Q-55.66 48.61 -55.66 48.19V19.32Q-55.66 14.3 -59.22 10.6Q-62.77 6.9 -67.93 6.9H-77.14L-77.28 47.91Q-77.28 48.61 -77.84 48.61ZM-77.14 -9.83H-65.14Q-60.82 -9.83 -57.47 -13.04Q-54.13 -16.25 -54.13 -20.85Q-54.13 -25.31 -57.4 -28.52Q-60.68 -31.73 -65.14 -31.73H-77.14ZM-24.98 48.61Q-25.53 48.61 -25.53 47.91L-25.26 -47.91Q-25.26 -48.47 -24.7 -48.47H3.48Q11.01 -48.47 17.35 -44.77Q23.7 -41.07 27.46 -34.87Q31.23 -28.66 31.23 -20.85Q31.23 -15.69 29.7 -11.58Q28.16 -7.46 26.07 -4.6Q23.98 -1.74 22.3 -0.35Q29.83 8.02 29.83 19.32L29.97 47.91Q29.97 48.61 29.28 48.61H13.52Q12.96 48.61 12.96 48.19V19.32Q12.96 14.3 9.4 10.6Q5.85 6.9 0.69 6.9H-8.52L-8.66 47.91Q-8.66 48.61 -9.22 48.61ZM-8.52 -9.83H3.48Q7.8 -9.83 11.15 -13.04Q14.49 -16.25 14.49 -20.85Q14.49 -25.31 11.22 -28.52Q7.94 -31.73 3.48 -31.73H-8.52ZM68.89 50Q61.36 50 55.15 46.16Q48.94 42.33 45.18 35.98Q41.41 29.64 41.41 21.97L41.55 -22.25Q41.55 -29.92 45.25 -36.19Q48.94 -42.47 55.22 -46.23Q61.49 -50 68.89 -50Q76.42 -50 82.55 -46.23Q88.69 -42.47 92.39 -36.19Q96.08 -29.92 96.08 -22.25L96.22 21.97Q96.22 29.64 92.53 35.98Q88.83 42.33 82.62 46.16Q76.42 50 68.89 50ZM68.89 33.12Q73.07 33.12 76.21 29.71Q79.35 26.29 79.35 21.97L79.21 -22.25Q79.21 -26.85 76.28 -30.06Q73.35 -33.26 68.89 -33.26Q64.56 -33.26 61.49 -30.13Q58.43 -26.99 58.43 -22.25V21.97Q58.43 26.57 61.49 29.85Q64.56 33.12 68.89 33.12ZM131.93 50Q124.4 50 118.19 46.16Q111.98 42.33 108.29 35.98Q104.59 29.64 104.59 21.97V15.55Q104.59 14.85 105.29 14.85H120.91Q121.47 14.85 121.47 15.55V21.97Q121.47 26.57 124.54 29.85Q127.6 33.12 131.93 33.12Q136.25 33.12 139.32 29.78Q142.39 26.43 142.39 21.97Q142.39 16.81 135.69 13.04Q133.46 11.79 128.72 9.14Q123.98 6.49 119.79 4.11Q112.12 -0.35 108.43 -7.11Q104.73 -13.88 104.73 -22.38Q104.73 -30.2 108.5 -36.4Q112.26 -42.61 118.47 -46.23Q124.67 -49.86 131.93 -49.86Q139.32 -49.86 145.53 -46.16Q151.73 -42.47 155.43 -36.26Q159.12 -30.06 159.12 -22.38V-10.95Q159.12 -10.39 158.57 -10.39H142.95Q142.39 -10.39 142.39 -10.95L142.25 -22.38Q142.25 -27.27 139.18 -30.33Q136.11 -33.4 131.93 -33.4Q127.6 -33.4 124.54 -30.13Q121.47 -26.85 121.47 -22.38Q121.47 -17.78 123.42 -14.71Q125.37 -11.65 130.53 -8.86Q131.23 -8.44 133.25 -7.39Q135.27 -6.35 137.65 -5.02Q140.02 -3.7 141.9 -2.72Q143.78 -1.74 144.2 -1.46Q151.17 2.44 155.22 8.09Q159.26 13.74 159.26 21.97Q159.26 29.92 155.57 36.26Q151.87 42.61 145.66 46.3Q139.46 50 131.93 50ZM165.68 47.91 182.97 -47.91Q183.11 -48.47 183.67 -48.47H203.89Q204.45 -48.47 204.59 -47.91L221.19 47.91Q221.33 48.61 220.63 48.61H205.15Q204.59 48.61 204.45 47.91L202.92 37.73H183.95L182.42 47.91Q182.28 48.61 181.72 48.61H166.24Q165.68 48.61 165.68 47.91ZM186.74 22.8H200.13L194.41 -16.39L193.57 -21.55L193.01 -16.39Z"/></svg></a>
+<nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="documentation.html" aria-current="page">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<a class="pill" href="index.html#availability">App Store</a>
+</div></header>
+<main id="main">
+<div class="page"><div class="wrap">
+<div class="dochead"><div class="tile"><img src="brand/symbol.svg?v=10" alt="" width="72" height="72"></div>
+<div><h1>Narrosa Documentation</h1>
+<p class="version">Version 1.0 · Updated December 2026</p>
+<p class="intro">How to write, design and publish books, papers and reports with Narrosa on Mac and iPad.</p></div></div>
+<div class="wiki">
+<nav class="toc" aria-label="Contents"><ol>
+<li><a href="#overview">Overview and requirements</a></li>
+<li><a href="#start">Getting started</a><ol><li><a href="#first-book">Create your first book</a></li><li><a href="#window">The workspace</a></li><li><a href="#viewing">Viewing pages</a></li></ol></li>
+<li><a href="#features">Feature reference</a><ol><li><a href="#writing">Writing and formatting</a></li><li><a href="#lists">Lists</a></li><li><a href="#sections">Sections and chapters</a></li><li><a href="#tables">Tables</a></li><li><a href="#images">Images and logos</a></li><li><a href="#equations">Equations</a></li><li><a href="#diagrams">Diagrams</a></li><li><a href="#references">Numbers and cross-references</a></li><li><a href="#citations">Citations and notes</a></li><li><a href="#templates">Templates</a></li><li><a href="#design">Page design</a></li><li><a href="#fonts">Fonts</a></li><li><a href="#languages">Languages</a></li><li><a href="#focus">Focus mode</a></li><li><a href="#statistics">Info and statistics</a></li><li><a href="#writing-tools">Writing Tools</a></li><li><a href="#import">Import</a></li><li><a href="#preflight">Preflight checks</a></li><li><a href="#export">Export</a></li><li><a href="#publishing">Publishing a book</a></li><li><a href="#library">Books, versions and backups</a></li><li><a href="#icloud">iCloud Drive and other folders</a></li><li><a href="#ipad">Differences on iPad</a></li><li><a href="#settings">App settings and accessibility</a></li></ol></li>
+<li><a href="#shortcuts">Keyboard shortcuts</a><ol><li><a href="#keys-app">Books and view</a></li><li><a href="#keys-edit">Editing and formatting</a></li><li><a href="#keys-insert">Inserting</a></li><li><a href="#keys-sections">In the list of sections</a></li></ol></li>
+<li><a href="#releases">Release notes</a><ol><li><a href="#v1-0">Version 1.0</a></li></ol></li>
+</ol></nav>
+<details class="toc-small"><summary>Contents</summary><ol>
+<li><a href="#overview">Overview and requirements</a></li>
+<li><a href="#start">Getting started</a><ol><li><a href="#first-book">Create your first book</a></li><li><a href="#window">The workspace</a></li><li><a href="#viewing">Viewing pages</a></li></ol></li>
+<li><a href="#features">Feature reference</a><ol><li><a href="#writing">Writing and formatting</a></li><li><a href="#lists">Lists</a></li><li><a href="#sections">Sections and chapters</a></li><li><a href="#tables">Tables</a></li><li><a href="#images">Images and logos</a></li><li><a href="#equations">Equations</a></li><li><a href="#diagrams">Diagrams</a></li><li><a href="#references">Numbers and cross-references</a></li><li><a href="#citations">Citations and notes</a></li><li><a href="#templates">Templates</a></li><li><a href="#design">Page design</a></li><li><a href="#fonts">Fonts</a></li><li><a href="#languages">Languages</a></li><li><a href="#focus">Focus mode</a></li><li><a href="#statistics">Info and statistics</a></li><li><a href="#writing-tools">Writing Tools</a></li><li><a href="#import">Import</a></li><li><a href="#preflight">Preflight checks</a></li><li><a href="#export">Export</a></li><li><a href="#publishing">Publishing a book</a></li><li><a href="#library">Books, versions and backups</a></li><li><a href="#icloud">iCloud Drive and other folders</a></li><li><a href="#ipad">Differences on iPad</a></li><li><a href="#settings">App settings and accessibility</a></li></ol></li>
+<li><a href="#shortcuts">Keyboard shortcuts</a><ol><li><a href="#keys-app">Books and view</a></li><li><a href="#keys-edit">Editing and formatting</a></li><li><a href="#keys-insert">Inserting</a></li><li><a href="#keys-sections">In the list of sections</a></li></ol></li>
+<li><a href="#releases">Release notes</a><ol><li><a href="#v1-0">Version 1.0</a></li></ol></li>
+</ol></details>
+<div class="prose">
+
+<h2 id="overview">Overview and requirements</h2>
+<p>Narrosa sets your text as finished pages while you write. You can work on the text, on the pages, or on both side by side.</p>
+<table>
+<tr><th>Requirement</th><th>Details</th></tr>
+<tr><td>Mac</td><td>macOS 15 or later</td></tr>
+<tr><td>iPad</td><td>iPadOS 18 or later</td></tr>
+<tr><td>Internet</td><td>Only to download additional fonts, or for iCloud Drive if you turn it on</td></tr>
+<tr><td>Account</td><td>None. iCloud Drive requires an Apple Account</td></tr>
+<tr><td>Writing Tools</td><td>A Mac with Apple Intelligence and macOS 15.2 or later</td></tr>
+<tr><td>App languages</td><td>33: Arabic, Catalan, Chinese (Simplified and Traditional), Croatian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese</td></tr>
+</table>
+
+<h2 id="start">Getting started</h2>
+<h3 id="first-book">Create your first book</h3>
+<ol>
+<li>In the template window, choose <strong>Blank Book</strong> or a template with sections and sample text. Click <strong>Create</strong>.</li>
+<li>Write, or import a document you already have.</li>
+<li>Set the look on the right. The pages update as you type.</li>
+<li>Click <strong>Export</strong>.</li>
+</ol>
+<p>Narrosa saves as you go, and once more when you quit. <strong>Continue</strong> in the template window opens your last book.</p>
+<div class="demo" role="group" aria-label="How Narrosa works">
+<input class="pause" type="checkbox" id="pause"><label class="pause-label" for="pause">Pause or play</label>
+<div class="stage">
+<div class="step"><p class="eyebrow">Write</p><div class="two"><div class="box "><p class="tag">You type</p><p class="code"># The Crossing</p><p class="code in" style="--d:0.6s">The sea was *older* than she had expected.</p></div><div class="box page-box in" style="--d:1.4s"><p class="tag">The page</p><p class="title">The Crossing</p><p>The sea was <em>older</em> than she had expected.</p></div></div></div>
+<div class="step"><p class="eyebrow">Cite</p><div class="two"><div class="box "><p class="tag">You type</p><p class="code">Coasts store carbon [@duarte2013].</p></div><div class="box page-box in" style="--d:6.4s"><p class="tag">The page</p><p>Coasts store carbon (Duarte et al., 2013).</p><p class="tag">The source is added to the reference list.</p></div></div></div>
+<div class="step"><p class="eyebrow">Publish</p><div class="two"><div class="box "><p class="tag">Finished book</p><p>Choose Export, then the format you need.</p></div><div class="box  in" style="--d:11.2s"><div class="chips"><span>PDF</span><span>PDF/X</span><span>EPUB</span><span>DOCX</span><span>LaTeX</span></div></div></div></div>
+</div>
+<p class="tag">Illustration</p>
+
+<h3 id="window">The workspace</h3>
+<table>
+<tr><th>Area</th><th>What it shows</th></tr>
+<tr><td>Left</td><td>The sections of your document, with page numbers and word counts</td></tr>
+<tr><td>Middle</td><td>Pages, text, or both. Drag the line between them to change their width</td></tr>
+<tr><td>Right</td><td><strong>Format</strong> for the look, <strong>Info</strong> for title, author, cover, sources and images, <strong>Outline</strong> for all headings</td></tr>
+</table>
+<p>Double-click a page to edit that place in the text. Click the page number to jump to another page. Click a heading in the Outline to go there, or fold the headings of a section with the arrow.</p>
+<h3 id="viewing">Viewing pages</h3>
+<p>Choose Fit Width, Fit Page or a percentage, pinch on the trackpad, or use the zoom shortcuts. Two-sided books can show one or two pages at a time. The ruler shows margins and gutter.</p>
+<p>The half-filled circle below the pages switches between <strong>Paper</strong>, <strong>Dimmed</strong> and <strong>Dark Page</strong>. This changes the screen only. Files and prints stay white. Narrosa remembers one choice for light windows and one for dark windows.</p>
+
+<h2 id="features">Feature reference</h2>
+<h3 id="writing">Writing and formatting</h3>
+<p>The editor uses Markdown, a plain-text format with simple marks. Marks stay hidden until the cursor reaches them, so bold text looks bold and headings look large. Press <kbd>⌥⌘U</kbd> to show all of them.</p>
+<p>Type <code>/</code> at the start of a line or after a space to open the insert menu, then keep typing to filter it. The bar below the text offers the same commands.</p>
+<table>
+<tr><th>Type</th><th>Result</th></tr>
+<tr><td><code># Title</code>, <code>## Heading</code></td><td>Chapter title and headings</td></tr>
+<tr><td><code>**bold**</code>, <code>*italic*</code>, <code>~~struck~~</code></td><td>Bold, italic and strikethrough</td></tr>
+<tr><td><code>- item</code>, <code>1. item</code>, <code>- [ ] task</code></td><td>Bulleted list, numbered list, checklist</td></tr>
+<tr><td><code>&gt; text</code></td><td>Quote</td></tr>
+<tr><td><code>&gt; [!note]</code></td><td>Note box. Tip, warning, important and caution work too</td></tr>
+<tr><td><code>----</code></td><td>Scene break</td></tr>
+<tr><td><code>+++</code></td><td>New page</td></tr>
+<tr><td><code>[text](https://…)</code></td><td>Link</td></tr>
+<tr><td><code>text^[A note.]</code></td><td>Footnote</td></tr>
+<tr><td><code>x^2^</code>, <code>H~2~O</code></td><td>Superscript and subscript</td></tr>
+<tr><td><code>`code`</code>, <code>```</code></td><td>Inline code and code block with highlighting</td></tr>
+<tr><td><code>%% remark %%</code></td><td>Private comment that is never exported</td></tr>
+</table>
+<p>Select text and drag it to another place, or drop it on a section in the sidebar. In books, one Return starts a new paragraph. In documents, leave an empty line. You can change this under <strong>Line break</strong>.</p>
+<h3 id="lists">Lists</h3>
+<p>Press Tab to move an item one level in and ⇧Tab to move it out. Items below it come along. Narrosa counts numbered items, so 2 becomes 1.1 and the rest follow. The first number of a list is yours: start with <code>5.</code> and it continues with 6. On an iPad without a keyboard, use <strong>Move Item In</strong> in the ¶ menu.</p>
+<h3 id="sections">Sections and chapters</h3>
+<p>A document is made of sections. The type of a section decides how it is set: a chapter starts a new page, a dedication stands alone, and references are compiled for you.</p>
+<p>Types: Title Page, Copyright Page, Dedication, Epigraph, Abstract, Preface or Acknowledgements, Part Divider, Chapter or Section, Appendix, References, Back Matter or About the Author.</p>
+<ul>
+<li>Drag sections to reorder them. A part takes its chapters along.</li>
+<li>Select several with ⌘ or ⇧ to edit their texts as one. Changes are saved in each section.</li>
+<li>Copy and paste sections, also into another book. Their images are included.</li>
+<li>Click <strong>•••</strong> to rename a section, change its type, leave it out of the export or remove it.</li>
+</ul>
+<h3 id="tables">Tables</h3>
+<p>Insert a table with <code>/table</code> and type in the cells. Tab moves to the next cell and adds a row after the last one. Return moves down one row. The + buttons at the edges add rows and columns, and a right-click moves, deletes or aligns them.</p>
+<p>Paste cells from a spreadsheet to fill a table. The line below that starts with <code>Table:</code> is the caption. Tables can have horizontal rules, a grid, shaded rows or no lines. To edit them as text, turn on <strong>Tables as Markdown</strong>.</p>
+<h3 id="images">Images and logos</h3>
+<p>Drop an image into the text, paste it or insert it. Click it to set the caption, description and width, or to replace it. Choose <strong>A page of its own</strong> or <strong>Whole page, to the edge</strong> for large pictures. The description is read aloud to people who cannot see the image.</p>
+<p>You can set one image for all chapter openings and one for scene breaks, or choose an image for a single chapter. The title page can carry a logo at the top, above the title or at the bottom, with its size in millimetres.</p>
+<p>JPEG and PNG work best. GIF, WebP, SVG, HEIC, AVIF and TIFF files are accepted as well. Sides longer than 4,000 pixels are reduced.</p>
+<h3 id="equations">Equations</h3>
+<p>Write equations in LaTeX. Use <code>$E = mc^2$</code> within a line and <code>$$ … $$</code> for a line of its own. The environments <code>equation</code>, <code>align</code>, <code>gather</code> and <code>multline</code> work too. Equations can be numbered automatically.</p>
+<h3 id="diagrams">Diagrams</h3>
+<p>Describe a diagram in a <code>mermaid</code> code block, and the picture appears below it and on the page. Mermaid covers flowcharts, sequences, timelines, pie and bar charts, mind maps and more. EPUB files and web pages receive vector graphics. If a line contains an error, Narrosa names it.</p>
+<h3 id="references">Numbers and cross-references</h3>
+<p>Name an item with <code>{#fig:map}</code> and refer to it with <code>@fig:map</code>. The page shows “Figure 1” with the current number. Names start with <code>fig:</code>, <code>tbl:</code>, <code>eq:</code>, <code>sec:</code> or <code>lst:</code>. Numbers run through the document or restart in each chapter.</p>
+<p>Turn on <strong>Number headings</strong> to number them on up to four levels with 1, I, i, A or a. Add <code>{-}</code> to leave a heading out. <strong>Write Numbers into the Text</strong> converts them to ordinary text.</p>
+<h3 id="citations">Citations and notes</h3>
+<p>Paste or import your sources under <strong>Info › Sources</strong> as BibTeX, BibLaTeX or CSL-JSON, the formats that reference managers export. Cite with <code>[@smith, p. 12]</code> or choose a source with <code>/cite</code>. The reference list is compiled from what you cite, and can include uncited sources.</p>
+<p>Included styles: APA 7, MLA 9, Chicago (author–date and footnotes), Harvard (Cite Them Right and Elsevier), IEEE, Vancouver, Nature, AMA, ACS, Springer Basic, DIN 1505-2, ISO 690 (author–date and numeric) and DGPs. You can import any other style as a .csl file.</p>
+<p>Notes appear at the foot of the page, at the end of the chapter or at the end of the document.</p>
+<h3 id="templates">Templates</h3>
+<table>
+<tr><th>Group</th><th>Templates</th></tr>
+<tr><td>Basic</td><td>Blank Book, Blank Paper</td></tr>
+<tr><td>Books</td><td>Novel, Classic, Paperback, Nonfiction, Novella, Poetry, Essays, Tales, Play, Textbook</td></tr>
+<tr><td>Work</td><td>Manual, Report, White Paper, Press Release, Specification</td></tr>
+<tr><td>Academic</td><td>Article, Two Columns, Social Science, Humanities, History, Monograph, Thesis, Term Paper</td></tr>
+</table>
+<p>A template sets the look and the sections. Applying one under <strong>Format</strong> changes the look only, and your text stays. Choose <strong>Save as Template…</strong> to keep a document as a template with its own name and category. You can sort templates into categories, export one as a file, and import templates, style sheets and documents.</p>
+<h3 id="design">Page design</h3>
+<p>Choose <strong>Print</strong>, <strong>eBook</strong> or <strong>Document</strong>, then a style, size, font and language. Search the settings by name, or open <strong>All settings…</strong> to see the rare ones. The arrow beside the template undoes your changes to its style.</p>
+<table>
+<tr><th>Group</th><th>What you can set</th></tr>
+<tr><td>Page</td><td>Trim or paper size, custom size, landscape, two-sided, bleed, margins, gutter from the page count, one or two columns, page color for e-books</td></tr>
+<tr><td>Text</td><td>Font, size, line height, justification, hyphenation, widow and orphan control, baseline grid, indents, paragraph and letter spacing, text color, smart punctuation, quotation marks, digits</td></tr>
+<tr><td>Chapters</td><td>Where chapters start, chapter label, space above the title, heading numbers, drop caps, scene break ornament</td></tr>
+<tr><td>Title pages</td><td>Title placement and size, hidden authors for blind review, Roman page numbers in the front matter</td></tr>
+<tr><td>Headers and footers</td><td>Six positions with page number, page count, title, chapter, section, author, date, version and your own fields</td></tr>
+<tr><td>Contents</td><td>One to four levels, dot leaders, list of figures, list of tables</td></tr>
+<tr><td>Notes and citations</td><td>Placement, marks, size, citation style, heading and spacing of the reference list</td></tr>
+<tr><td>Figures and tables</td><td>Width, alignment, floating, numbering, captions, table style, repeated header row</td></tr>
+<tr><td>Equations and code</td><td>Numbering, alignment, size, line numbers, highlighting and background of code</td></tr>
+<tr><td>Lists, quotes, links</td><td>Bullets, indents, quote bar, accent color, link style, web links as notes</td></tr>
+<tr><td>Markdown extras</td><td>How annotations, deletions, marked text and raw source are treated</td></tr>
+<tr><td>Review and PDF</td><td>Line numbers, watermark, clickable links, PDF bookmarks</td></tr>
+</table>
+<p>Paper sizes are A4, A5, B5, US Letter and US Legal. Book sizes include 5 × 8, 5.5 × 8.5, 6 × 9, 7 × 10 and 8.5 × 11 inches, and A5.</p>
+<h3 id="fonts">Fonts</h3>
+<p>Twelve open fonts are included: EB Garamond, Lora, Merriweather, Source Serif 4, Libre Baskerville, Libre Bodoni, Source Sans 3, Inter, Jost, Arimo, Tinos and JetBrains Mono. You can use them in anything you publish. Tinos has the same letter widths as Times New Roman, and Arimo the same as Arial.</p>
+<p>More than 100 additional open fonts can be downloaded, including fonts for other scripts. Each is downloaded once. On the Mac you can use installed fonts, and <strong>Add Fonts…</strong> accepts your own files. Fonts that may only be viewed and printed are left out of e-books and web pages.</p>
+<h3 id="languages">Languages</h3>
+<p>The language of a document sets hyphenation, quotation marks, words such as “Chapter” and the reading direction. You can choose from 122 languages. Books in right-to-left languages such as Arabic, Hebrew, Persian and Urdu open from the right.</p>
+<p>Give a paragraph its own language with <strong>¶ › Language</strong>. You can also replace the words that Narrosa adds, such as “Contents”, under <strong>Info</strong>. In Arabic and Hebrew, the whole window is mirrored.</p>
+<h3 id="focus">Focus mode</h3>
+<p>Press <kbd>⇧⌘F</kbd> to fill the screen with your text. <strong>Dim</strong> keeps only the current paragraph bright. <strong>Typewriter</strong> keeps the current line in the middle. Shortcuts and the insert menu work as usual, and Escape takes you back.</p>
+<h3 id="statistics">Info and statistics</h3>
+<p><strong>Info</strong> holds the details of a document, such as title, author, publisher and ISBN. Remove fields you do not need and add your own. Put a field name in braces, such as <code>{Client}</code>, to print its value in a header or footer.</p>
+<p>Statistics cover words, characters with and without spaces, sentences, paragraphs, lines, pages, reading time, speaking time, average word length and average sentence length.</p>
+<h3 id="writing-tools">Writing Tools</h3>
+<p>On supported Mac models, Apple’s Writing Tools can proofread, rewrite and summarize text. Select text, or use the current paragraph, and click the Writing Tools button. Citations, equations and formatting are protected, and Narrosa tells you if one is missing afterwards. <kbd>⌘Z</kbd> undoes the whole change. Apple’s terms apply to text you process with Writing Tools.</p>
+<h3 id="import">Import</h3>
+<p>Choose <strong>Open…</strong> to import a document as a new book, or <strong>Import into This Book…</strong> to add it to the current one. Narrosa sorts the text into title, abstract, chapters and references.</p>
+<table>
+<tr><th>Format</th><th>What to expect</th></tr>
+<tr><td>DOCX</td><td>The best result, with headings, notes, tables, images and equations</td></tr>
+<tr><td>DOC</td><td>Text, headings, tables and notes, without bold, italics or images</td></tr>
+<tr><td>RTF</td><td>Text and formatting, without images</td></tr>
+<tr><td>ODT, LaTeX, HTML, XML</td><td>Structure and text. Add missing images yourself</td></tr>
+<tr><td>Markdown, plain text, Ulysses and zip archives</td><td>As written</td></tr>
+</table>
+<p>PDF files cannot be imported.</p>
+<h3 id="preflight">Preflight checks</h3>
+<p>An amber line above the settings search tells you when something needs attention. Click it to see the list.</p>
+<ul>
+<li>Print: page count, gutter and outside margins, bleed, image resolution of at least 300 dpi</li>
+<li>E-book: cover size and shape, author, images without a caption or description</li>
+<li>Both: ISBN check digit, missing fonts and characters, faulty equations and diagrams, missing images</li>
+</ul>
+<h3 id="export">Export</h3>
+<p>PDF and EPUB open a preview of the finished book. You can try another style for that file only, or keep it in the book. Other formats are saved at once.</p>
+<table>
+<tr><th>Format</th><th>Use it for</th></tr>
+<tr><td>PDF</td><td>Reading, sending and print on demand</td></tr>
+<tr><td>Print-Ready PDF (PDF/X)</td><td>Printing houses that ask for it</td></tr>
+<tr><td>EPUB</td><td>E-book stores and readers</td></tr>
+<tr><td>DOCX, ODT, RTF</td><td>Editors, publishers and other writing apps</td></tr>
+<tr><td>Open in Pages</td><td>Editing in Apple Pages</td></tr>
+<tr><td>LaTeX</td><td>Journals and universities</td></tr>
+<tr><td>Web Page (HTML)</td><td>A single file for a website</td></tr>
+<tr><td>Markdown, Plain Text</td><td>Archives and other tools. Markdown includes its images in a zip file</td></tr>
+<tr><td>Journal XML (JATS), JSON</td><td>Journals and automated workflows</td></tr>
+<tr><td>Print File (HTML), Layout Program (ICML)</td><td>Printing from a browser, and page layout apps</td></tr>
+</table>
+<h3 id="publishing">Publishing a book</h3>
+<p><strong>In print:</strong> choose Print and the trim size your printer asks for, then export the PDF. Order a proof before you sell. The printed cover is a separate file that Narrosa does not make.</p>
+<p><strong>As an e-book:</strong> choose eBook and fill in title, author, publisher and year. Add a tall cover, ideally 1,600 × 2,560 pixels, and a description, subjects and series under <strong>E-book details</strong>. Export the EPUB. An e-book needs its own ISBN.</p>
+<h3 id="library">Books, versions and backups</h3>
+<p><strong>My Books</strong> shows every book. You can duplicate or delete one there. Deleted books stay under <strong>Recently Deleted</strong> for 30 days.</p>
+<p>Narrosa keeps a version every ten minutes while you write: the latest twelve, then one a day for 30 days. <strong>Earlier Versions…</strong> compares one with your book. Restore a paragraph, a section, the title, the look or everything, or open the version as a separate book. Your present text is kept as a version first.</p>
+<p>Narrosa also writes one backup file per book and day. On the Mac, choose <strong>Books › Show Backups</strong>. On iPad, look in the Files app under On My iPad › Narrosa › Backups. <strong>Save Project…</strong> makes a file with text, images, sources and style.</p>
+<h3 id="icloud">iCloud Drive and other folders</h3>
+<p>Turn on <strong>Settings › Books › Keep books in iCloud</strong> on each device. Every book becomes a file in iCloud Drive › Narrosa and also stays on the device, so you can write offline.</p>
+<p>If a book was edited on two devices, Narrosa merges the edits paragraph by paragraph. When the same paragraph changed on both, the newer text is used and the other is kept under Earlier Versions. You can choose any other folder instead, such as one of a cloud service. Templates, fonts and settings stay on each device.</p>
+<h3 id="ipad">Differences on iPad</h3>
+<ul>
+<li>Touch and hold a section for its commands. <strong>Select</strong> chooses several.</li>
+<li>Commands from the Mac menu bar are under <strong>•••</strong>. iPadOS 26 also shows a menu bar.</li>
+<li>In focus mode, tap the text to show the controls.</li>
+<li>Exports are saved with the Files app. <strong>Open in Pages</strong> uses the share sheet.</li>
+</ul>
+<h3 id="settings">App settings and accessibility</h3>
+<table>
+<tr><th>Tab</th><th>Settings</th></tr>
+<tr><td>General</td><td>Units</td></tr>
+<tr><td>Editor</td><td>Line or paragraph numbers in the margin, Markdown marks, tables as Markdown</td></tr>
+<tr><td>Statistics</td><td>Which values appear in Info and in focus mode</td></tr>
+<tr><td>Books</td><td>iCloud Drive or another folder</td></tr>
+</table>
+<p>New books use the language, paper size and region of your Mac or iPad. The app follows your accent and highlight colors, light and dark appearance, Increase Contrast, Reduce Transparency and Reduce Motion. A book you have started keeps its own language, region and paper.</p>
+
+<h2 id="shortcuts">Keyboard shortcuts</h2>
+<h3 id="keys-app">Books and view</h3>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>⌘N</kbd></td><td>New book (Mac)</td></tr>
+<tr><td><kbd>⌘O</kbd></td><td>Open a document (Mac)</td></tr>
+<tr><td><kbd>⌘S</kbd></td><td>Save project</td></tr>
+<tr><td><kbd>⌘E</kbd></td><td>Export PDF</td></tr>
+<tr><td><kbd>⌥⌘B</kbd></td><td>My Books</td></tr>
+<tr><td><kbd>⌥⌘O</kbd></td><td>Outline</td></tr>
+<tr><td><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd></td><td>Pages, both, text (Mac)</td></tr>
+<tr><td><kbd>⌘+</kbd> <kbd>⌘−</kbd></td><td>Zoom in, zoom out</td></tr>
+<tr><td><kbd>⌘0</kbd> <kbd>⌘9</kbd></td><td>Actual size, whole page</td></tr>
+<tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Turn pages</td></tr>
+<tr><td><kbd>⇧⌘F</kbd></td><td>Focus mode</td></tr>
+<tr><td><kbd>⌘,</kbd></td><td>Settings</td></tr>
+</table>
+<h3 id="keys-edit">Editing and formatting</h3>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Undo, redo</td></tr>
+<tr><td><kbd>⌘F</kbd></td><td>Find and replace</td></tr>
+<tr><td><kbd>⌥⌘U</kbd> or <kbd>⌘/</kbd></td><td>Show or hide Markdown marks</td></tr>
+<tr><td><kbd>⌘B</kbd> <kbd>⌘I</kbd> <kbd>⌘K</kbd></td><td>Bold, italic, link</td></tr>
+<tr><td><kbd>⇧⌘X</kbd> <kbd>⇧⌘C</kbd></td><td>Strikethrough, inline code</td></tr>
+<tr><td><kbd>⌥⌘0</kbd></td><td>Text</td></tr>
+<tr><td><kbd>⌥⌘1</kbd> to <kbd>⌥⌘4</kbd></td><td>Chapter title, heading 2 to 4</td></tr>
+<tr><td><kbd>⇧⌘7</kbd> <kbd>⇧⌘8</kbd> <kbd>⇧⌘9</kbd></td><td>Numbered list, bulleted list, checklist</td></tr>
+<tr><td><kbd>⌘]</kbd> <kbd>⌘[</kbd></td><td>Move list item in, out</td></tr>
+<tr><td><kbd>⇧⌘.</kbd></td><td>Quote</td></tr>
+<tr><td><kbd>⌃⌘↑</kbd> <kbd>⌃⌘↓</kbd></td><td>Move the paragraph up, down</td></tr>
+</table>
+<h3 id="keys-insert">Inserting</h3>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>/</kbd></td><td>Insert menu</td></tr>
+<tr><td><kbd>⇧⌘I</kbd></td><td>Image</td></tr>
+<tr><td><kbd>⌥⌘T</kbd></td><td>Table</td></tr>
+<tr><td><kbd>⌥⌘G</kbd></td><td>Diagram</td></tr>
+<tr><td><kbd>⌥⌘E</kbd></td><td>Equation</td></tr>
+<tr><td><kbd>⌥⌘C</kbd></td><td>Code block</td></tr>
+<tr><td><kbd>⌥⌘F</kbd></td><td>Footnote</td></tr>
+<tr><td><kbd>⌥⌘K</kbd></td><td>Comment</td></tr>
+<tr><td><kbd>⌘↩</kbd></td><td>Page break</td></tr>
+</table>
+<h3 id="keys-sections">In the list of sections</h3>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>Return</kbd></td><td>Rename</td></tr>
+<tr><td><kbd>⌘D</kbd></td><td>Duplicate</td></tr>
+<tr><td><kbd>⌘C</kbd> <kbd>⌘X</kbd> <kbd>⌘V</kbd></td><td>Copy, cut, paste sections</td></tr>
+<tr><td><kbd>⌘A</kbd></td><td>Select all sections</td></tr>
+<tr><td><kbd>⇧↑</kbd> <kbd>⇧↓</kbd></td><td>Select more sections</td></tr>
+<tr><td><kbd>⌥↑</kbd> <kbd>⌥↓</kbd></td><td>Move the selected sections</td></tr>
+<tr><td><kbd>⌫</kbd></td><td>Remove the selected sections</td></tr>
+</table>
+
+<h2 id="releases">Release notes</h2>
+<!-- New versions go here, at the top. -->
+<h3 id="v1-0">Version 1.0</h3>
+<p>The first release, for Mac and iPad.</p>
+<ul>
+<li>Text and typeset pages side by side, with white, dimmed or dark pages.</li>
+<li>25 templates, and your own with names and categories.</li>
+<li>Tables, images, equations, diagrams, footnotes and citations in 16 styles.</li>
+<li>Several chapters as one text, focus mode and statistics.</li>
+<li>122 document languages, twelve included fonts and more to download.</li>
+<li>Export to PDF, EPUB, DOCX and eleven more formats, with preflight checks.</li>
+<li>Earlier versions, daily backups and iCloud Drive.</li>
+<li>Apple’s Writing Tools on supported Mac models.</li>
+</ul>
+</div></div>
+</div></div>
+</main>
+<footer class="foot"><div class="wrap">
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="documentation.html">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:mail@fedewiner.com">mail@fedewiner.com</a><a href="https://fedewiner.github.io/keskin-site/">Keskin</a></nav>
+<div class="sign"><a href="https://www.fedewiner.com" aria-label="Federico Winer"><img src="brand/fw-logo.svg?v=10" alt="FW" width="28" height="28"></a>
+<p>Copyright 2026 <a href="https://www.fedewiner.com">Federico Winer</a> (<a href="https://www.fedewiner.com">www.fedewiner.com</a>)</p></div>
+</div></footer>
+</body>
+</html>
